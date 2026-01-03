@@ -1,2 +1,4 @@
+Project_Ines_Anastasia/Assets/UI/video_fond.mp4 filter=lfs diff=lfs merge=lfs -text
+Project_Ines_Anastasia/Assets/Models/Appartment/source/appartamento_fbx/appartamento_fbx.fbx filter=lfs diff=lfs merge=lfs -text
 *.mp4 filter=lfs diff=lfs merge=lfs -text
 *.fbx filter=lfs diff=lfs merge=lfs -text
