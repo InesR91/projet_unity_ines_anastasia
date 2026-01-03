@@ -1,0 +1,1078 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\CityToWarTrigger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\CityToWarTrigger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts copie\\StressManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts copie\\StressManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\CityToWarTrigger2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\CityToWarTrigger2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\PlayerMovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\PlayerMovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\CameraShake.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\CameraShake.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\HallucinationProcess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\HallucinationProcess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\HallucinationPostProcess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\HallucinationPostProcess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\VisionStressFX.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\VisionStressFX.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\PsyDialogTrigger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\PsyDialogTrigger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\DustParticles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\DustParticles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\HeartBeatQTE.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\HeartBeatQTE.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\SoldierHelp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\SoldierHelp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\FloorDistortionDriver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\FloorDistortionDriver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\PlayerReturnPsy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\PlayerReturnPsy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\PlayerReturnSpawn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\PlayerReturnSpawn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\WarCrisis3Controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\WarCrisis3Controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\SceneChanger1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\SceneChanger1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\Partie2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\Partie2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\Change_scene_city.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\Change_scene_city.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\Intro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\Intro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\PlayerMovementRotation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\PlayerMovementRotation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\WarSpawnManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\WarSpawnManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\StressVisuals.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\StressVisuals.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\WarCrisisManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\WarCrisisManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\PenseGuerre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\PenseGuerre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts copie\\PremierPens\u00E9.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts copie\\PremierPens\u00E9.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\RestorPortalPosition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\RestorPortalPosition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\TypeWriterEffect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\TypeWriterEffect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\SoldierFall.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\SoldierFall.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\HelicopterRotation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\HelicopterRotation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\RotorSpin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\RotorSpin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\ScenePortal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\ScenePortal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts copie\\RadioStation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts copie\\RadioStation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\WhiteFlash.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\WhiteFlash.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts copie\\PlayerSpawnManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts copie\\PlayerSpawnManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\Change_scene_appart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\Change_scene_appart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts copie\\LetterInteraction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts copie\\LetterInteraction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts copie\\LettreManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts copie\\LettreManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\StressVisual.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\StressVisual.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\StressVisualEffect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\StressVisualEffect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\inesr\\Downloads\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts copie\\StressManager2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\inesr\\Downloads\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\WarManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\inesr\\Downloads\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts copie\\ReturnFromWar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\inesr\\Downloads\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\ReturnFromWar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Library\\PackageCache\\com.unity.ugui@1.0.0\\Runtime\\EventSystem\\InputModules\\StandaloneInputModule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Library\\PackageCache\\com.unity.ugui@1.0.0\\Runtime\\EventSystem\\InputModules\\StandaloneInputModule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\inesr\\Downloads\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts copie\\PlayerSpawnManager2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts copie\\Pense\u0301SurRadio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts copie\\Pense\u0301SurRadio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\inesr\\Downloads\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\PlayerAnimationStressed.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\FadeManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\FadeManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\FadeManagerDebut.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\FadeManagerDebut.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\DialoguButton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\DialoguButton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\inesr\\Downloads\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\PsyDialogPlayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\PortalMemory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\PortalMemory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\inesr\\Downloads\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\RestorePlayerPosition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\inesr\\Downloads\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\PlayerPositionMemory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\CarMovementZ.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\CarMovementZ.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\CarMovementX.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\CarMovementX.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\inesr\\Downloads\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\CarMovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\inesr\\Downloads\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\LettreManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\inesr\\Downloads\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\PositionLoader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\inesr\\Downloads\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\NewBehaviourScript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\inesr\\Downloads\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\PlayerPositionManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\LetterRead.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\LetterRead.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\Change_scene_psy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\Change_scene_psy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\OpenDoor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\OpenDoor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\ChangeScene.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\ChangeScene.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CityToWarTrigger2.cs",
+              "DocumentMoniker": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\CityToWarTrigger2.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\CityToWarTrigger2.cs",
+              "ToolTip": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\CityToWarTrigger2.cs",
+              "RelativeToolTip": "Assets\\Scripts\\CityToWarTrigger2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T18:17:58.503Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StressManager.cs",
+              "DocumentMoniker": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts copie\\StressManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts copie\\StressManager.cs",
+              "ToolTip": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts copie\\StressManager.cs",
+              "RelativeToolTip": "Assets\\Scripts copie\\StressManager.cs",
+              "ViewState": "AgIAAKwAAAAAAAAAAAAQwMUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-10T21:10:56.476Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CameraShake.cs",
+              "DocumentMoniker": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\CameraShake.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\CameraShake.cs",
+              "ToolTip": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\CameraShake.cs",
+              "RelativeToolTip": "Assets\\Scripts\\CameraShake.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwCMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-10T22:52:24.957Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CityToWarTrigger.cs",
+              "DocumentMoniker": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\CityToWarTrigger.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\CityToWarTrigger.cs",
+              "ToolTip": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\CityToWarTrigger.cs",
+              "RelativeToolTip": "Assets\\Scripts\\CityToWarTrigger.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAwwD8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T22:35:39.003Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PlayerMovement.cs",
+              "DocumentMoniker": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\PlayerMovement.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PlayerMovement.cs",
+              "ToolTip": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\PlayerMovement.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PlayerMovement.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAADcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-09T20:58:17.088Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "HallucinationProcess.cs",
+              "DocumentMoniker": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\HallucinationProcess.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\HallucinationProcess.cs",
+              "ToolTip": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\HallucinationProcess.cs",
+              "RelativeToolTip": "Assets\\Scripts\\HallucinationProcess.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAQwAMAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T22:13:23.615Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "HallucinationPostProcess.cs",
+              "DocumentMoniker": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\HallucinationPostProcess.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\HallucinationPostProcess.cs",
+              "ToolTip": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\HallucinationPostProcess.cs",
+              "RelativeToolTip": "Assets\\Scripts\\HallucinationPostProcess.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAADkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T19:40:19.981Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "VisionStressFX.cs",
+              "DocumentMoniker": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\VisionStressFX.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\VisionStressFX.cs",
+              "ToolTip": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\VisionStressFX.cs",
+              "RelativeToolTip": "Assets\\Scripts\\VisionStressFX.cs",
+              "ViewState": "AgIAAL0AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T18:45:08.117Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PsyDialogTrigger.cs",
+              "DocumentMoniker": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\PsyDialogTrigger.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PsyDialogTrigger.cs",
+              "ToolTip": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\PsyDialogTrigger.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PsyDialogTrigger.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAAC8AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-09T21:24:51.312Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "PlayerReturnPsy.cs",
+              "DocumentMoniker": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\PlayerReturnPsy.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PlayerReturnPsy.cs",
+              "ToolTip": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\PlayerReturnPsy.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PlayerReturnPsy.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABYAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T18:56:48.41Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DustParticles.cs",
+              "DocumentMoniker": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\DustParticles.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\DustParticles.cs",
+              "ToolTip": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\DustParticles.cs",
+              "RelativeToolTip": "Assets\\Scripts\\DustParticles.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T17:24:05.747Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "FloorDistortionDriver.cs",
+              "DocumentMoniker": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\FloorDistortionDriver.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\FloorDistortionDriver.cs",
+              "ToolTip": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\FloorDistortionDriver.cs",
+              "RelativeToolTip": "Assets\\Scripts\\FloorDistortionDriver.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAQwDMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T19:40:50.392Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "HeartBeatQTE.cs",
+              "DocumentMoniker": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\HeartBeatQTE.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\HeartBeatQTE.cs",
+              "ToolTip": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\HeartBeatQTE.cs",
+              "RelativeToolTip": "Assets\\Scripts\\HeartBeatQTE.cs",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAAABsAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-10T21:43:30.392Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "SoldierHelp.cs",
+              "DocumentMoniker": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\SoldierHelp.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\SoldierHelp.cs",
+              "ToolTip": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\SoldierHelp.cs",
+              "RelativeToolTip": "Assets\\Scripts\\SoldierHelp.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAADcAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T22:07:24.741Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "PlayerReturnSpawn.cs",
+              "DocumentMoniker": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\PlayerReturnSpawn.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PlayerReturnSpawn.cs",
+              "ToolTip": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\PlayerReturnSpawn.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PlayerReturnSpawn.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABgAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T22:58:27.354Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "WarCrisis3Controller.cs",
+              "DocumentMoniker": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\WarCrisis3Controller.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\WarCrisis3Controller.cs",
+              "ToolTip": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\WarCrisis3Controller.cs",
+              "RelativeToolTip": "Assets\\Scripts\\WarCrisis3Controller.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T15:15:08.25Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Intro.cs",
+              "DocumentMoniker": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\Intro.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Intro.cs",
+              "ToolTip": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\Intro.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Intro.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T20:34:22.464Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "SceneChanger1.cs",
+              "DocumentMoniker": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\SceneChanger1.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\SceneChanger1.cs",
+              "ToolTip": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\SceneChanger1.cs",
+              "RelativeToolTip": "Assets\\Scripts\\SceneChanger1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T01:17:25.391Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Change_scene_city.cs",
+              "DocumentMoniker": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\Change_scene_city.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Change_scene_city.cs",
+              "ToolTip": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\Change_scene_city.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Change_scene_city.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-04T10:04:16.886Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Partie2.cs",
+              "DocumentMoniker": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\Partie2.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Partie2.cs",
+              "ToolTip": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\Partie2.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Partie2.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAAAcAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-10T13:41:55.504Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "WarSpawnManager.cs",
+              "DocumentMoniker": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\WarSpawnManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\WarSpawnManager.cs",
+              "ToolTip": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\WarSpawnManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\WarSpawnManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T22:37:54.483Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "PlayerMovementRotation.cs",
+              "DocumentMoniker": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\PlayerMovementRotation.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PlayerMovementRotation.cs",
+              "ToolTip": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\PlayerMovementRotation.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PlayerMovementRotation.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAqwE8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-12T08:31:17.767Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "StressVisuals.cs",
+              "DocumentMoniker": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\StressVisuals.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\StressVisuals.cs",
+              "ToolTip": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\StressVisuals.cs",
+              "RelativeToolTip": "Assets\\Scripts\\StressVisuals.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAqwCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T22:12:22.761Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "WarCrisisManager.cs",
+              "DocumentMoniker": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\WarCrisisManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\WarCrisisManager.cs",
+              "ToolTip": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\WarCrisisManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\WarCrisisManager.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAqwEMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T21:47:17.753Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "PenseGuerre.cs",
+              "DocumentMoniker": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\PenseGuerre.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PenseGuerre.cs",
+              "ToolTip": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\PenseGuerre.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PenseGuerre.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAqwCMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-12T15:03:57.891Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "PremierPens\u00E9.cs",
+              "DocumentMoniker": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts copie\\PremierPens\u00E9.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts copie\\PremierPens\u00E9.cs",
+              "ToolTip": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts copie\\PremierPens\u00E9.cs",
+              "RelativeToolTip": "Assets\\Scripts copie\\PremierPens\u00E9.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAqwCMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-12T15:10:48.874Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "RestorPortalPosition.cs",
+              "DocumentMoniker": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\RestorPortalPosition.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\RestorPortalPosition.cs",
+              "ToolTip": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\RestorPortalPosition.cs",
+              "RelativeToolTip": "Assets\\Scripts\\RestorPortalPosition.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAcAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-09T17:51:45.798Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "TypeWriterEffect.cs",
+              "DocumentMoniker": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\TypeWriterEffect.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\TypeWriterEffect.cs",
+              "ToolTip": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\TypeWriterEffect.cs",
+              "RelativeToolTip": "Assets\\Scripts\\TypeWriterEffect.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAAADcAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-07T08:13:59.169Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "SoldierFall.cs",
+              "DocumentMoniker": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\SoldierFall.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\SoldierFall.cs",
+              "ToolTip": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\SoldierFall.cs",
+              "RelativeToolTip": "Assets\\Scripts\\SoldierFall.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T22:20:21.464Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "HelicopterRotation.cs",
+              "DocumentMoniker": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\HelicopterRotation.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\HelicopterRotation.cs",
+              "ToolTip": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\HelicopterRotation.cs",
+              "RelativeToolTip": "Assets\\Scripts\\HelicopterRotation.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAqwD8AAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T21:42:05.835Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "RotorSpin.cs",
+              "DocumentMoniker": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\RotorSpin.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\RotorSpin.cs",
+              "ToolTip": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\RotorSpin.cs",
+              "RelativeToolTip": "Assets\\Scripts\\RotorSpin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T22:15:42.266Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ScenePortal.cs",
+              "DocumentMoniker": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\ScenePortal.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\ScenePortal.cs",
+              "ToolTip": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\ScenePortal.cs",
+              "RelativeToolTip": "Assets\\Scripts\\ScenePortal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-09T17:50:08.536Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "RadioStation.cs",
+              "DocumentMoniker": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts copie\\RadioStation.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts copie\\RadioStation.cs",
+              "ToolTip": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts copie\\RadioStation.cs",
+              "RelativeToolTip": "Assets\\Scripts copie\\RadioStation.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAAACsAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T22:54:54.521Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "WhiteFlash.cs",
+              "DocumentMoniker": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\WhiteFlash.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\WhiteFlash.cs",
+              "ToolTip": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\WhiteFlash.cs",
+              "RelativeToolTip": "Assets\\Scripts\\WhiteFlash.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T15:46:45.577Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "PlayerSpawnManager.cs",
+              "DocumentMoniker": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts copie\\PlayerSpawnManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts copie\\PlayerSpawnManager.cs",
+              "ToolTip": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts copie\\PlayerSpawnManager.cs",
+              "RelativeToolTip": "Assets\\Scripts copie\\PlayerSpawnManager.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAAwFsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-12T16:55:10.82Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Change_scene_appart.cs",
+              "DocumentMoniker": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\Change_scene_appart.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Change_scene_appart.cs",
+              "ToolTip": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\Change_scene_appart.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Change_scene_appart.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-04T09:04:46.754Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "LetterInteraction.cs",
+              "DocumentMoniker": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts copie\\LetterInteraction.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts copie\\LetterInteraction.cs",
+              "ToolTip": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts copie\\LetterInteraction.cs",
+              "RelativeToolTip": "Assets\\Scripts copie\\LetterInteraction.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAAACIAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-10T17:15:28.009Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "LettreManager.cs",
+              "DocumentMoniker": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts copie\\LettreManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts copie\\LettreManager.cs",
+              "ToolTip": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts copie\\LettreManager.cs",
+              "RelativeToolTip": "Assets\\Scripts copie\\LettreManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-10T17:16:34.091Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "StressVisual.cs",
+              "DocumentMoniker": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\StressVisual.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\StressVisual.cs",
+              "ToolTip": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\StressVisual.cs",
+              "RelativeToolTip": "Assets\\Scripts\\StressVisual.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T21:58:31.312Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "StressManager2.cs",
+              "DocumentMoniker": "C:\\Users\\inesr\\Downloads\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts copie\\StressManager2.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts copie\\StressManager2.cs",
+              "ToolTip": "C:\\Users\\inesr\\Downloads\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts copie\\StressManager2.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts copie\\StressManager2.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-12T19:12:37.884Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "StressVisualEffect.cs",
+              "DocumentMoniker": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\StressVisualEffect.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\StressVisualEffect.cs",
+              "ToolTip": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\StressVisualEffect.cs",
+              "RelativeToolTip": "Assets\\Scripts\\StressVisualEffect.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-10T22:43:23.28Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "ReturnFromWar.cs",
+              "DocumentMoniker": "C:\\Users\\inesr\\Downloads\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts copie\\ReturnFromWar.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts copie\\ReturnFromWar.cs",
+              "ToolTip": "C:\\Users\\inesr\\Downloads\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts copie\\ReturnFromWar.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts copie\\ReturnFromWar.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAowBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-12T19:26:47.121Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "WarManager.cs",
+              "DocumentMoniker": "C:\\Users\\inesr\\Downloads\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\WarManager.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\WarManager.cs",
+              "ToolTip": "C:\\Users\\inesr\\Downloads\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\WarManager.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\WarManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-12T20:35:01.187Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "PlayerAnimationStressed.cs",
+              "DocumentMoniker": "C:\\Users\\inesr\\Downloads\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\PlayerAnimationStressed.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\PlayerAnimationStressed.cs",
+              "ToolTip": "C:\\Users\\inesr\\Downloads\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\PlayerAnimationStressed.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\PlayerAnimationStressed.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAowBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-12T16:08:25.736Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "StandaloneInputModule.cs",
+              "DocumentMoniker": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Library\\PackageCache\\com.unity.ugui@1.0.0\\Runtime\\EventSystem\\InputModules\\StandaloneInputModule.cs",
+              "RelativeDocumentMoniker": "Library\\PackageCache\\com.unity.ugui@1.0.0\\Runtime\\EventSystem\\InputModules\\StandaloneInputModule.cs",
+              "ToolTip": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Library\\PackageCache\\com.unity.ugui@1.0.0\\Runtime\\EventSystem\\InputModules\\StandaloneInputModule.cs",
+              "RelativeToolTip": "Library\\PackageCache\\com.unity.ugui@1.0.0\\Runtime\\EventSystem\\InputModules\\StandaloneInputModule.cs",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-12T18:48:28.293Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "PlayerSpawnManager2.cs",
+              "DocumentMoniker": "C:\\Users\\inesr\\Downloads\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts copie\\PlayerSpawnManager2.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts copie\\PlayerSpawnManager2.cs",
+              "ToolTip": "C:\\Users\\inesr\\Downloads\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts copie\\PlayerSpawnManager2.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts copie\\PlayerSpawnManager2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-12T18:52:30.45Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "ReturnFromWar.cs",
+              "DocumentMoniker": "C:\\Users\\inesr\\Downloads\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\ReturnFromWar.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\ReturnFromWar.cs",
+              "ToolTip": "C:\\Users\\inesr\\Downloads\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\ReturnFromWar.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\ReturnFromWar.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-12T18:59:00.961Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Pense\u0301SurRadio.cs",
+              "DocumentMoniker": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts copie\\Pense\u0301SurRadio.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts copie\\Pense\u0301SurRadio.cs",
+              "ToolTip": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts copie\\Pense\u0301SurRadio.cs",
+              "RelativeToolTip": "Assets\\Scripts copie\\Pense\u0301SurRadio.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-12T15:00:03.67Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "FadeManagerDebut.cs",
+              "DocumentMoniker": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\FadeManagerDebut.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\FadeManagerDebut.cs",
+              "ToolTip": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\FadeManagerDebut.cs",
+              "RelativeToolTip": "Assets\\Scripts\\FadeManagerDebut.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-10T21:33:15.455Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "FadeManager.cs",
+              "DocumentMoniker": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\FadeManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\FadeManager.cs",
+              "ToolTip": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\FadeManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\FadeManager.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-10T21:21:11.213Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "DialoguButton.cs",
+              "DocumentMoniker": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\DialoguButton.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\DialoguButton.cs",
+              "ToolTip": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\DialoguButton.cs",
+              "RelativeToolTip": "Assets\\Scripts\\DialoguButton.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-09T21:51:00.071Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "PsyDialogPlayer.cs",
+              "DocumentMoniker": "C:\\Users\\inesr\\Downloads\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\PsyDialogPlayer.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\PsyDialogPlayer.cs",
+              "ToolTip": "C:\\Users\\inesr\\Downloads\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\PsyDialogPlayer.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\PsyDialogPlayer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-09T21:23:38.277Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "PortalMemory.cs",
+              "DocumentMoniker": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\PortalMemory.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PortalMemory.cs",
+              "ToolTip": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\PortalMemory.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PortalMemory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-09T17:50:38.776Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "RestorePlayerPosition.cs",
+              "DocumentMoniker": "C:\\Users\\inesr\\Downloads\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\RestorePlayerPosition.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\RestorePlayerPosition.cs",
+              "ToolTip": "C:\\Users\\inesr\\Downloads\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\RestorePlayerPosition.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\RestorePlayerPosition.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-09T17:38:04.597Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "PlayerPositionMemory.cs",
+              "DocumentMoniker": "C:\\Users\\inesr\\Downloads\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\PlayerPositionMemory.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\PlayerPositionMemory.cs",
+              "ToolTip": "C:\\Users\\inesr\\Downloads\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\PlayerPositionMemory.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\PlayerPositionMemory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-09T17:34:07.811Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "CarMovementZ.cs",
+              "DocumentMoniker": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\CarMovementZ.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\CarMovementZ.cs",
+              "ToolTip": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\CarMovementZ.cs",
+              "RelativeToolTip": "Assets\\Scripts\\CarMovementZ.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-09T07:52:55.427Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "CarMovementX.cs",
+              "DocumentMoniker": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\CarMovementX.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\CarMovementX.cs",
+              "ToolTip": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\CarMovementX.cs",
+              "RelativeToolTip": "Assets\\Scripts\\CarMovementX.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-09T07:45:14.625Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "CarMovement.cs",
+              "DocumentMoniker": "C:\\Users\\inesr\\Downloads\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\CarMovement.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\CarMovement.cs",
+              "ToolTip": "C:\\Users\\inesr\\Downloads\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\CarMovement.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\CarMovement.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-08T21:59:17.396Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "PositionLoader.cs",
+              "DocumentMoniker": "C:\\Users\\inesr\\Downloads\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\PositionLoader.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\PositionLoader.cs",
+              "ToolTip": "C:\\Users\\inesr\\Downloads\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\PositionLoader.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\PositionLoader.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-07T07:43:48.391Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "PlayerPositionManager.cs",
+              "DocumentMoniker": "C:\\Users\\inesr\\Downloads\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\PlayerPositionManager.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\PlayerPositionManager.cs",
+              "ToolTip": "C:\\Users\\inesr\\Downloads\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\PlayerPositionManager.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\PlayerPositionManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-07T07:36:46.326Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "LettreManager.cs",
+              "DocumentMoniker": "C:\\Users\\inesr\\Downloads\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\LettreManager.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\LettreManager.cs",
+              "ToolTip": "C:\\Users\\inesr\\Downloads\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\LettreManager.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\LettreManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T20:57:53.581Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "Change_scene_psy.cs",
+              "DocumentMoniker": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\Change_scene_psy.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Change_scene_psy.cs",
+              "ToolTip": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\Change_scene_psy.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Change_scene_psy.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-04T09:10:59.361Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "NewBehaviourScript.cs",
+              "DocumentMoniker": "C:\\Users\\inesr\\Downloads\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\NewBehaviourScript.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\NewBehaviourScript.cs",
+              "ToolTip": "C:\\Users\\inesr\\Downloads\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\NewBehaviourScript.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\NewBehaviourScript.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAowA8AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-22T21:04:25.111Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "LetterRead.cs",
+              "DocumentMoniker": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\LetterRead.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\LetterRead.cs",
+              "ToolTip": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\LetterRead.cs",
+              "RelativeToolTip": "Assets\\Scripts\\LetterRead.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T21:04:03.29Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "OpenDoor.cs",
+              "DocumentMoniker": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\OpenDoor.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\OpenDoor.cs",
+              "ToolTip": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\OpenDoor.cs",
+              "RelativeToolTip": "Assets\\Scripts\\OpenDoor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-27T16:11:49.314Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "ChangeScene.cs",
+              "DocumentMoniker": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\ChangeScene.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\ChangeScene.cs",
+              "ToolTip": "C:\\Users\\inesr\\Downloads\\ESIEE PARIS COURS\\UNITY\\Project_Ines_Anastasia\\Project_Ines_Anastasia\\Assets\\Scripts\\ChangeScene.cs",
+              "RelativeToolTip": "Assets\\Scripts\\ChangeScene.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-27T15:45:06.748Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 0
+    path: Assets/Scenes/SampleScene.unity
+    guid: 2cda21678427bb548ad8e370d2f30fe5
+  - enabled: 1
+    path: Assets/Scenes/Exterieur_Scene.unity
+    guid: 617119f887c89cc4ead86379c68ef8d3
+  - enabled: 1
+    path: Assets/Scenes/PsyScene.unity
+    guid: 29f1e99efb2063a4282c36df99988a6f
+  - enabled: 1
+    path: Assets/Scenes/IntroScene.unity
+    guid: 249018d4d13353d42a2fbad4891f30e4
+  - enabled: 0
+    path: Assets/Scenes/LettreScene.unity
+    guid: 1810223b8e22f6441aebb172faf191ea
+  - enabled: 1
+    path: Assets/Scenes/WarScene.unity
+    guid: 6c764b9b3d6458a41be685cb65dc1898
+  - enabled: 1
+    path: Assets/Scenes/Partie2Scene.unity
+    guid: bebc2716a774ff542ba075790866853b
+  - enabled: 1
+    path: Assets/Scenes/SampleScene.unity
+    guid: 2cda21678427bb548ad8e370d2f30fe5
+  - enabled: 1
+    path: Assets/Scenes/LettreScene.unity
+    guid: 1810223b8e22f6441aebb172faf191ea
+  - enabled: 1
+    path: Assets/Scenes/SampleSceneHappy.unity
+    guid: 988cd23e791d4487b9da512d75ce64de
+  m_configObjects: {}
